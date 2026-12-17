@@ -44,65 +44,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[MongoDB Atlas Index Management & Performance Advisor](https://mongodb.com)**  
-
-  Automated index optimization suite in MongoDB Atlas that analyzes slow query shapes, recommends compound indexes with ESR (Equality, Sort, Range) ordering, flags redundant/unused indexes, and supports rolling index builds.
-
-
-
-- **[OtterTune](https://ottertune.com)**  
-
-  AI-powered database tuning and index optimization service that continuously analyzes query workloads, identifies missing or unused indexes, and recommends optimal index configurations for PostgreSQL and MySQL.
-
-
-
-- **[EverSQL](https://eversql.com)**  
-
-  Automated SQL query and index advisor that inspects slow query logs, rewrites inefficient SQL statements, and generates composite index recommendations tailored to PostgreSQL and MySQL schemas.
-
-
-
-- **[pganalyze Indexing Engine](https://pganalyze.com)**  
-
-  Constraint-programming-based PostgreSQL index advisor that evaluates full query workloads, models write-overhead vs. read-speedup trade-offs, and recommends minimal optimal index sets.
-
-
-
-- **[SolarWinds Database Performance Monitor (DPM)](https://solarwinds.com)**  
-
-  Cloud-native database performance and index analysis platform tracking index usage ratios, full table scans, and query execution plans across MySQL, PostgreSQL, MongoDB, and Redis.
-
-
-
-- **[Datadog Database Monitoring (DBM)](https://datadoghq.com)**  
-
-  Full-stack cloud observability platform surfacing missing index warnings, sequential scan spikes, index bloat metrics, and normalized execution plans correlated with application traces.
-
-
-
-- **[Studio 3T Index Manager](https://studio3t.com)**  
-
-  Visual MongoDB IDE and index management tool enabling DBAs to build, hide, drop, compare, and analyze index selectivity and query coverage across replica sets and sharded clusters.
-
-
-
-- **[Reindex / Cloud Search & GraphQL Indexing Platforms](https://elastic.co)**  
-
-  Managed indexing services and Elastic Cloud deployments automating shard sizing, inverted index lifecycle management (ILM), and zero-downtime reindexing pipelines.
-
-
-
-- **[Algolia](https://algolia.com)**  
-
-  Hosted search-as-a-service platform providing real-time incremental indexing, custom ranking rules, typo tolerance, and sub-20ms query responses offloaded from primary databases.
-
-
-
-- **[Elastic Cloud (Managed Elasticsearch)](https://elastic.co)**  
-
-  Managed distributed search and analytics engine offering automated index lifecycle management, frozen/cold tiering, and dense vector HNSW indexing for high-speed retrieval.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Datadog Database Monitoring (DBM)](https://datadoghq.com)** | Full-stack cloud observability platform surfacing missing index warnings, sequential scan spikes, index bloat metrics, and normalized execution plans correlated with application traces. | **$70/database host/month** (plus Infrastructure Monitoring from $15/host/month) | **14-day free trial** of full DBM suite; Free Infrastructure tier covers up to 5 hosts with 1-day metric retention | **~$4.28B–$4.5B** TTM revenue (~$63B market cap, NASDAQ: DDOG) |
+| **[MongoDB Atlas Index Management & Performance Advisor](https://mongodb.com)** | Automated index optimization suite in MongoDB Atlas that analyzes slow query shapes, recommends compound indexes with ESR (Equality, Sort, Range) ordering, flags redundant/unused indexes, and supports rolling index builds. | **$0.011/hour** (~$8/month baseline, capped at $30/month) for Flex Tier; Dedicated M10 starts at **$56.94/month** ($0.08/hour) | **Free forever (M0)**: 512 MB storage, shared vCPU/RAM, max 100 ops/sec, 10 GB/7-day network transfer, no automated backups | **~$2.46B–$2.93B** annual/TTM revenue (~$21B market cap, NASDAQ: MDB) |
+| **[Elastic Cloud (Managed Elasticsearch)](https://elastic.co)** | Managed distributed search and analytics engine offering automated index lifecycle management, frozen/cold tiering, and dense vector HNSW indexing for high-speed retrieval. | **$99/month** (Hosted Standard Tier); Serverless starts at ~$0.09/hr Search VCU, ~$0.14/hr Ingest VCU, $0.047/GB-month storage | **14-day free trial** across Search, Observability, and Security (no permanent free hosted tier) | **~$1.74B–$1.87B** annual/TTM revenue (NYSE: ESTC) |
+| **[Reindex / Cloud Search & GraphQL Indexing Platforms](https://elastic.co)** | Managed indexing services and Elastic Cloud deployments automating shard sizing, inverted index lifecycle management (ILM), and zero-downtime reindexing pipelines. | **$99/month** (Elastic Cloud Hosted Standard Tier) | **14-day free trial** on Elastic Cloud | **~$1.74B–$1.87B** annual/TTM revenue (Elastic, NYSE: ESTC) |
+| **[SolarWinds Database Performance Monitor (DPM)](https://solarwinds.com)** | Cloud-native database performance and index analysis platform tracking index usage ratios, full table scans, and query execution plans across MySQL, PostgreSQL, MongoDB, and Redis. | **$142/database/month** (base database monitoring tier) | **14-day free trial** with full DPM functionality (30-day trial for broader observability suites) | **~$796.9M** annual revenue (~$4.4B acquisition valuation) |
+| **[Algolia](https://algolia.com)** | Hosted search-as-a-service platform providing real-time incremental indexing, custom ranking rules, typo tolerance, and sub-20ms query responses offloaded from primary databases. | **$0/month** base on Grow plan; overages at **$0.50 per 1,000 searches** and **$0.40 per 1,000 records** | **Free forever (Build)**: 10,000 search requests/month, 50,000 records, 5,000 recommendation requests, 5,000 crawls/month | **~$250M** ARR ($2.25B Series D valuation) |
+| **[Studio 3T Index Manager](https://studio3t.com)** | Visual MongoDB IDE and index management tool enabling DBAs to build, hide, drop, compare, and analyze index selectivity and query coverage across replica sets and sharded clusters. | **$499/user/year** (Professional Edition); **$699/user/year** (Ultimate Edition) | **Free forever (Community Edition)**: non-commercial personal use only, max **3 database connections**; **14-day free trial** for paid editions | **~$12M–$13M** est. annual revenue (privately held) |
+| **[EverSQL](https://eversql.com)** | Automated SQL query and index advisor that inspects slow query logs, rewrites inefficient SQL statements, and generates composite index recommendations tailored to PostgreSQL and MySQL schemas. | **$29–$40/month** (individual/small team plans) | **Free forever**: limited to **1 query optimization run** and restricted sensor monitoring | **Acquired by Aiven** (undisclosed standalone; Aiven valued at $3B) |
+| **[OtterTune](https://ottertune.com)** | AI-powered database tuning and index optimization service that continuously analyzes query workloads, identifies missing or unused indexes, and recommends optimal index configurations for PostgreSQL and MySQL. | **$110–$550/month** (estimated starting fleet tiers) | **Free trial** available (time-limited evaluation; no permanent free tier) | **~$2M+** est. annual revenue ($14.6M–$17.1M VC raised) |
+| **[pganalyze Indexing Engine](https://pganalyze.com)** | Constraint-programming-based PostgreSQL index advisor that evaluates full query workloads, models write-overhead vs. read-speedup trade-offs, and recommends minimal optimal index sets. | **$149/month** (Production plan: 1 database server, 14-day history); Scale starts at **$399/month** (4 servers) | **14-day free trial** with full Scale-tier features, unlimited users (no permanent free tier) | **~$880K** est. ARR (bootstrapped) |
 
 
 
