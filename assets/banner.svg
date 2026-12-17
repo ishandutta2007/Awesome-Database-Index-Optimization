@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1021"/>
+      <stop offset="50%" stop-color="#131b3a"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+
+    <filter id="textShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#000000" flood-opacity="0.75"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Background Orbs -->
+  <circle cx="220" cy="110" r="170" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;270;220" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="110;140;110" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="210" r="190" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;930;980" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="210;175;210" dur="11s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated B-Tree / Index Graph Accent (kept subtle in background) -->
+  <g stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.5" fill="none">
+    <line x1="140" y1="70" x2="90" y2="130"/>
+    <line x1="140" y1="70" x2="190" y2="130"/>
+    <line x1="1060" y1="70" x2="1010" y2="130"/>
+    <line x1="1060" y1="70" x2="1110" y2="130"/>
+    <circle cx="140" cy="70" r="6" fill="#38bdf8" fill-opacity="0.35">
+      <animate attributeName="r" values="5;8;5" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="90" cy="130" r="4" fill="#818cf8" fill-opacity="0.35"/>
+    <circle cx="190" cy="130" r="4" fill="#818cf8" fill-opacity="0.35"/>
+    <circle cx="1060" cy="70" r="6" fill="#c084fc" fill-opacity="0.35">
+      <animate attributeName="r" values="5;8;5" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1010" cy="130" r="4" fill="#818cf8" fill-opacity="0.35"/>
+    <circle cx="1110" cy="130" r="4" fill="#818cf8" fill-opacity="0.35"/>
+  </g>
+
+  <!-- Animated Scanline / Pulse Bar -->
+  <rect x="200" y="255" width="800" height="3" rx="1.5" fill="#1e293b"/>
+  <rect x="200" y="255" width="220" height="3" rx="1.5" fill="url(#accentGrad)">
+    <animate attributeName="x" values="200;780;200" dur="5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Foreground Title & Subtitle (drawn last so never occluded) -->
+  <g filter="url(#textShadow)" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="135" font-size="42" font-weight="800" fill="#ffffff" letter-spacing="-0.5">
+      Awesome Database Index Optimization
+    </text>
+    <text x="600" y="180" font-size="19" font-weight="500" fill="#cbd5e1">
+      Automated Index Advisors • Hypothetical Indexing • Vector &amp; Search Indexes
+    </text>
+    <text x="600" y="218" font-size="14" font-weight="600" fill="#38bdf8" letter-spacing="1.2">
+      SAAS PLATFORMS • OPEN-SOURCE TOOLS • QUERY PLAN TUNING
+    </text>
+  </g>
+</svg>

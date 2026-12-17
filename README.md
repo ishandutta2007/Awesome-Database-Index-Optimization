@@ -1,48 +1,45 @@
-# Awesome-Database-Index-Optimization
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Database Index Optimization Banner" width="100%" />
+</p>
 
-# Awesome-Database-Index-Optimization
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Database-Index-Optimization/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Database-Index-Optimization?style=flat-square" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-## Top Database Index Optimization Ecosystem
+# 🚀 Awesome Database Index Optimization
 
-
-
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
-
-*Focused on Automated Index Advisors, Hypothetical Index Testing, Unused/Duplicate Index Detection, Search & Vector Indexing & Query Plan Tuning*  
+> **Curated List of SaaS/Commercial Platforms & Open-Source GitHub Projects for Database Index Optimization, Automated Index Advisors, Hypothetical Index Testing, Unused/Duplicate Index Detection, Search & Vector Indexing, and SQL Query Plan Tuning.**
 
 **Last updated: December 2026**
 
+This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Database Index Optimization**. These tools analyze workload predicates (`WHERE`, `JOIN`, `ORDER BY`), detect missing, redundant, bloated, or unused indexes, test hypothetical indexes without storage overhead, automate online non-blocking index rebuilds, and optimize B-Tree, GIN, GiST, BRIN, HNSW vector, and inverted search indexes across PostgreSQL, MySQL, MongoDB, NoSQL, and search engines.
 
+**Examples** include Datadog DBM, MongoDB Atlas, Elastic Cloud, SolarWinds DPM, Algolia, OtterTune, EverSQL, pganalyze, Meilisearch, Milvus, Qdrant, and pgvector.
 
-This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Database Index Optimization**. These tools analyze workload predicates (`WHERE`, `JOIN`, `ORDER BY`), detect missing, redundant, bloated, or unused indexes, test hypothetical indexes without storage overhead, automate online non-blocking index rebuilds, and optimize B-Tree, GIN, GiST, BRIN, HNSW vector, and inverted search indexes across relational, NoSQL, and search engines.
+**Open-source emphasis**: Heavily expanded with major active projects for self-hosting, automated PostgreSQL/MySQL index advisors, hypothetical index extensions, online index maintenance tools, and high-performance search/vector indexing engines — ideal for DBAs, backend developers, performance engineers, and search architects.
 
+---
 
+## 📑 Table of Contents
 
-**Examples** include MongoDB Index Management, OtterTune, EverSQL, pganalyze, SolarWinds DPM, Datadog DBM, Studio 3T, Reindex, Algolia, and Elasticsearch (the category leaders). 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
+---
 
+## 📊 Sector Overview & Market Dynamics
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, automated PostgreSQL/MySQL index advisors, hypothetical index extensions, online index maintenance tools, and high-performance search/vector indexing engines — ideal for DBAs, backend developers, performance engineers, and search architects.
+The global database performance monitoring, observability, and index optimization market is estimated at **$5B–$8B+ annually** (spanning broader database observability, managed search, and AI-driven query tuning) and continues to grow rapidly alongside cloud-native and vector/AI workloads. The sector is **moderately fragmented**: large observability and cloud database incumbents (Datadog, MongoDB, Elastic, SolarWinds) capture significant enterprise share, while specialized index advisors (pganalyze, EverSQL, OtterTune) and high-growth open-source vector/search engines (Meilisearch, Milvus, Qdrant, pgvector) thrive by solving deep engine-specific indexing challenges.
 
+---
 
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS / Hosted Platforms
 
 | Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -57,138 +54,97 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[OtterTune](https://ottertune.com)** | AI-powered database tuning and index optimization service that continuously analyzes query workloads, identifies missing or unused indexes, and recommends optimal index configurations for PostgreSQL and MySQL. | **$110–$550/month** (estimated starting fleet tiers) | **Free trial** available (time-limited evaluation; no permanent free tier) | **~$2M+** est. annual revenue ($14.6M–$17.1M VC raised) |
 | **[pganalyze Indexing Engine](https://pganalyze.com)** | Constraint-programming-based PostgreSQL index advisor that evaluates full query workloads, models write-overhead vs. read-speedup trade-offs, and recommends minimal optimal index sets. | **$149/month** (Production plan: 1 database server, 14-day history); Scale starts at **$399/month** (4 servers) | **14-day free trial** with full Scale-tier features, unlimited users (no permanent free tier) | **~$880K** est. ARR (bootstrapped) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*Sorted by GitHub star count (descending).*
 
-
-
-- **[Dexter (PostgreSQL Index Advisor)](https://github.com)**  
-
-  Automatic open-source indexer for PostgreSQL that ingests slow query logs or `pg_stat_statements` and tests candidate indexes using `HypoPG` to recommend high-impact additions.
-
-
-
-- **[HypoPG](https://github.com)**  
-
-  Essential PostgreSQL extension adding support for hypothetical (virtual) indexes so DBAs and automated advisors can verify whether an index improves an `EXPLAIN` plan without incurring disk or write overhead.
-
-
-
-- **[pg_qualstats](https://github.com)**  
-
-  PostgreSQL extension recording detailed statistics on predicates (`WHERE` and `JOIN` clauses) executed across queries to identify missing single-column and multi-column indexes.
-
-
-
-- **[PoWA (PostgreSQL Workload Analyzer)](https://github.com)**  
-
-  Open-source workload profiler and index advisor for PostgreSQL combining `pg_stat_statements` and `pg_qualstats` to suggest optimal indexes via a web dashboard.
-
-
-
-- **[pgHero](https://github.com)**  
-
-  Lightweight, open-source PostgreSQL performance and index health dashboard surfacing missing indexes, unused indexes, duplicate indexes, and index bloat percentages.
-
-
-
-- **[pg_repack](https://github.com)**  
-
-  High-speed open-source PostgreSQL utility for rebuilding bloated tables and indexes online without holding heavy `ACCESS EXCLUSIVE` locks that block production reads and writes.
-
-
-
-- **[pgindexhealth](https://github.com)**  
-
-  Open-source Java library and diagnostic tool for analyzing PostgreSQL index health—detecting invalid, duplicated, intersected, bloated, or missing foreign-key indexes in CI/CD and production.
-
-
-
-- **[pt-duplicate-key-checker & pt-index-usage (Percona Toolkit)](https://github.com)**  
-
-  Battle-tested open-source command-line utilities for MySQL and MariaDB that inspect table schemas and slow query logs to find redundant, duplicate, and unused indexes.
-
-
-
-- **[gh-ost (GitHub's Online Schema Transmogrifier)](https://github.com)**  
-
-  Triggerless online schema and index migration solution for MySQL enabling DBAs to add, drop, or rebuild large indexes safely with pausable, throttled replication-stream execution.
-
-
-
-- **[pt-online-schema-change (Percona Toolkit)](https://github.com)**  
-
-  Widely deployed open-source tool for altering MySQL table structures and adding/rebuilding indexes online without locking tables during high-concurrency traffic.
-
-
-
-- **[pgvector](https://github.com)**  
-
-  Open-source vector similarity search extension for PostgreSQL providing specialized HNSW and IVFFlat approximate nearest-neighbor indexes alongside standard relational B-Tree indexes.
-
-
-
-- **[ParadeDB (`pg_search` & `pg_analytics`)](https://github.com)**  
-
-  Open-source PostgreSQL extension built on Rust and Tantivy adding BM25 full-text search indexes and columnar analytical indexing directly inside Postgres.
-
-
-
-- **[OpenSearch](https://github.com)**  
-
-  Community-driven, Apache 2.0-licensed open-source search and analytics suite forked from Elasticsearch offering distributed inverted indexes, k-NN vector indexing, and Index State Management.
-
-
-
-- **[Meilisearch](https://github.com)**  
-
+- **[Meilisearch](https://github.com/meilisearch/meilisearch)** [![GitHub stars](https://img.shields.io/github/stars/meilisearch/meilisearch?style=social&color=white)](https://github.com/meilisearch/meilisearch/stargazers)  
   Lightning-fast, open-source search engine written in Rust utilizing LMDB and custom prefix/typo-tolerant indexes as a self-hosted drop-in alternative to Algolia.
 
-
-
-- **[Typesense](https://github.com)**  
-
-  Fast, typo-tolerant open-source search engine written in C++ engineered for sub-50ms instant search indexing with low memory overhead and simple configuration.
-
-
-
-- **[Manticore Search](https://github.com)**  
-
-  High-performance open-source C++ search and columnar database featuring real-time inverted indexes, secondary indexes, and SQL wire-protocol compatibility.
-
-
-
-- **[Qdrant](https://github.com)**  
-
-  Open-source vector similarity search engine written in Rust featuring custom payload-aware HNSW graph indexes, quantization, and zero-downtime index optimization.
-
-
-
-- **[Milvus](https://github.com)**  
-
+- **[Milvus](https://github.com/milvus-io/milvus)** [![GitHub stars](https://img.shields.io/github/stars/milvus-io/milvus?style=social&color=white)](https://github.com/milvus-io/milvus/stargazers)  
   Cloud-native open-source vector database supporting multiple tunable index types (`HNSW`, `IVF_FLAT`, `IVF_PQ`, `DiskANN`, `SCANN`) for billion-scale similarity indexing.
 
+- **[Qdrant](https://github.com/qdrant/qdrant)** [![GitHub stars](https://img.shields.io/github/stars/qdrant/qdrant?style=social&color=white)](https://github.com/qdrant/qdrant/stargazers)  
+  Open-source vector similarity search engine written in Rust featuring custom payload-aware HNSW graph indexes, quantization, and zero-downtime index optimization.
 
+- **[Typesense](https://github.com/typesense/typesense)** [![GitHub stars](https://img.shields.io/github/stars/typesense/typesense?style=social&color=white)](https://github.com/typesense/typesense/stargazers)  
+  Fast, typo-tolerant open-source search engine written in C++ engineered for sub-50ms instant search indexing with low memory overhead and simple configuration.
 
-- **[Tantivy](https://github.com)**  
+- **[pgvector](https://github.com/pgvector/pgvector)** [![GitHub stars](https://img.shields.io/github/stars/pgvector/pgvector?style=social&color=white)](https://github.com/pgvector/pgvector/stargazers)  
+  Open-source vector similarity search extension for PostgreSQL providing specialized HNSW and IVFFlat approximate nearest-neighbor indexes alongside standard relational B-Tree indexes.
 
+- **[Weaviate](https://github.com/weaviate/weaviate)** [![GitHub stars](https://img.shields.io/github/stars/weaviate/weaviate?style=social&color=white)](https://github.com/weaviate/weaviate/stargazers)  
+  Open-source, AI-native vector database combining HNSW vector indexes with inverted BM25 indexes for hybrid search and dynamic index quantization.
+
+- **[Tantivy](https://github.com/quickwit-oss/tantivy)** [![GitHub stars](https://img.shields.io/github/stars/quickwit-oss/tantivy?style=social&color=white)](https://github.com/quickwit-oss/tantivy/stargazers)  
   Full-text search engine library written in Rust inspired by Apache Lucene, powering high-speed inverted index construction and compressed postings lists.
 
+- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
+  Community-driven, Apache 2.0-licensed open-source search and analytics suite forked from Elasticsearch offering distributed inverted indexes, k-NN vector indexing, and Index State Management.
 
+- **[gh-ost (GitHub's Online Schema Transmogrifier)](https://github.com/github/gh-ost)** [![GitHub stars](https://img.shields.io/github/stars/github/gh-ost?style=social&color=white)](https://github.com/github/gh-ost/stargazers)  
+  Triggerless online schema and index migration solution for MySQL enabling DBAs to add, drop, or rebuild large indexes safely with pausable, throttled replication-stream execution.
 
-- **[Apache Lucene](https://github.com)**  
+- **[Manticore Search](https://github.com/manticoresoftware/manticoresearch)** [![GitHub stars](https://img.shields.io/github/stars/manticoresoftware/manticoresearch?style=social&color=white)](https://github.com/manticoresoftware/manticoresearch/stargazers)  
+  High-performance open-source C++ search and columnar database featuring real-time inverted indexes, secondary indexes, and SQL wire-protocol compatibility.
 
+- **[Quickwit](https://github.com/quickwit-oss/quickwit)** [![GitHub stars](https://img.shields.io/github/stars/quickwit-oss/quickwit?style=social&color=white)](https://github.com/quickwit-oss/quickwit/stargazers)  
+  Cloud-native, distributed search engine built on Tantivy designed for sub-second full-text and log indexing directly on object storage (S3/GCS).
+
+- **[ParadeDB (`pg_search` & `pg_analytics`)](https://github.com/paradedb/paradedb)** [![GitHub stars](https://img.shields.io/github/stars/paradedb/paradedb?style=social&color=white)](https://github.com/paradedb/paradedb/stargazers)  
+  Open-source PostgreSQL extension built on Rust and Tantivy adding BM25 full-text search indexes and columnar analytical indexing directly inside Postgres.
+
+- **[pgHero](https://github.com/ankane/pghero)** [![GitHub stars](https://img.shields.io/github/stars/ankane/pghero?style=social&color=white)](https://github.com/ankane/pghero/stargazers)  
+  Lightweight, open-source PostgreSQL performance and index health dashboard surfacing missing indexes, unused indexes, duplicate indexes, and index bloat percentages.
+
+- **[Apache Lucene](https://github.com/apache/lucene)** [![GitHub stars](https://img.shields.io/github/stars/apache/lucene?style=social&color=white)](https://github.com/apache/lucene/stargazers)  
   Foundational open-source high-performance text search engine library providing inverted indexes, BKD spatial trees, and HNSW vector indexes for Elasticsearch, OpenSearch, and Solr.
 
+- **[PEV2 (Postgres Explain Visualizer 2)](https://github.com/dalibo/pev2)** [![GitHub stars](https://img.shields.io/github/stars/dalibo/pev2?style=social&color=white)](https://github.com/dalibo/pev2/stargazers)  
+  Open-source visual `EXPLAIN` plan analyzer that highlights expensive sequential scans, bitmap heap scans, and index-only scan opportunities.
 
+- **[pg_partman](https://github.com/pgpartman/pg_partman)** [![GitHub stars](https://img.shields.io/github/stars/pgpartman/pg_partman?style=social&color=white)](https://github.com/pgpartman/pg_partman/stargazers)  
+  Partition management extension for PostgreSQL that keeps B-Tree and BRIN indexes small, fast, and cache-friendly by automating time- and serial-based table partitioning.
 
-### Additional Strong Open-Source Options
+- **[pg_repack](https://github.com/reorg/pg_repack)** [![GitHub stars](https://img.shields.io/github/stars/reorg/pg_repack?style=social&color=white)](https://github.com/reorg/pg_repack/stargazers)  
+  High-speed open-source PostgreSQL utility for rebuilding bloated tables and indexes online without holding heavy `ACCESS EXCLUSIVE` locks that block production reads and writes.
 
+- **[Dexter (PostgreSQL Index Advisor)](https://github.com/ankane/dexter)** [![GitHub stars](https://img.shields.io/github/stars/ankane/dexter?style=social&color=white)](https://github.com/ankane/dexter/stargazers)  
+  Automatic open-source indexer for PostgreSQL that ingests slow query logs or `pg_stat_statements` and tests candidate indexes using `HypoPG` to recommend high-impact additions.
 
+- **[HypoPG](https://github.com/HypoPG/hypopg)** [![GitHub stars](https://img.shields.io/github/stars/HypoPG/hypopg?style=social&color=white)](https://github.com/HypoPG/hypopg/stargazers)  
+  Essential PostgreSQL extension adding support for hypothetical (virtual) indexes so DBAs and automated advisors can verify whether an index improves an `EXPLAIN` plan without incurring disk or write overhead.
 
-- **[pg_stat_statements (PostgreSQL)](https://github.com)** — Built-in PostgreSQL extension tracking buffer hits vs. disk reads (`shared_blks_hit/read`) to uncover queries suffering from sequential scans.
+- **[Percona Toolkit (`pt-duplicate-key-checker`, `pt-index-usage`, `pt-online-schema-change`)](https://github.com/percona/percona-toolkit)** [![GitHub stars](https://img.shields.io/github/stars/percona/percona-toolkit?style=social&color=white)](https://github.com/percona/percona-toolkit/stargazers)  
+  Battle-tested open-source command-line utilities for MySQL and MariaDB that inspect schemas, find redundant/unused indexes, and perform non-blocking online index migrations.
 
-- **[PEV2 (Postgres Explain Visualizer 2)](https://github.com)** — Open-source visual `EXPLAIN` plan analyzer that highlights expensive sequential scans, bitmap heap scans, and index-only scan opportunities.
+- **[mongosh](https://github.com/mongodb-js/mongosh)** [![GitHub stars](https://img.shields.io/github/stars/mongodb-js/mongosh?style=social&color=white)](https://github.com/mongodb-js/mongosh/stargazers)  
+  Official open-source MongoDB Shell for inspecting index hit counters (`$indexStats`), ESR key patterns, and `IXSCAN` vs. `COLLSCAN` execution plans.
 
-- **[mongosh & MongoDB Compass Community](https://github.com)** — Official open-source MongoDB tools for inspecting index hit counters (`$indexStats`), ESR key patterns, and `IXSCAN` vs. `COLLSCAN` execution plans.
+- **[pg_qualstats](https://github.com/powa-team/pg_qualstats)** [![GitHub stars](https://img.shields.io/github/stars/powa-team/pg_qualstats?style=social&color=white)](https://github.com/powa-team/pg_qualstats/stargazers)  
+  PostgreSQL extension recording detailed statistics on predicates (`WHERE` and `JOIN` clauses) executed across queries to identify missing single-column and multi-column indexes.
+
+- **[pgindexhealth](https://github.com/mfvanek/pg-index-health)** [![GitHub stars](https://img.shields.io/github/stars/mfvanek/pg-index-health?style=social&color=white)](https://github.com/mfvanek/pg-index-health/stargazers)  
+  Open-source Java library and diagnostic tool for analyzing PostgreSQL index health—detecting invalid, duplicated, intersected, bloated, or missing foreign-key indexes in CI/CD and production.
+
+- **[PoWA (PostgreSQL Workload Analyzer)](https://github.com/powa-team/powa-web)** [![GitHub stars](https://img.shields.io/github/stars/powa-team/powa-web?style=social&color=white)](https://github.com/powa-team/powa-web/stargazers)  
+  Open-source workload profiler and index advisor for PostgreSQL combining `pg_stat_statements` and `pg_qualstats` to suggest optimal indexes via a web dashboard.
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Database-Index-Optimization&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Database-Index-Optimization&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Database Index Optimization**! 🙏 If you found this curated list helpful:
+
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** and open a PR to contribute new tools or updates
+- 📢 **Share** it with your engineering team, DBAs, and community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing maintenance!
