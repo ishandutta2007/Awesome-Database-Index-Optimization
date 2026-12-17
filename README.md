@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Database-Index-Optimization/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Database-Index-Optimization?style=flat-square" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Database-Index-Optimization/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Database-Index-Optimization?style=flat-square" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
@@ -58,78 +58,78 @@ The global database performance monitoring, observability, and index optimizatio
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending).*
+*Sorted by GitHub Stars_Count (descending).*
 
-- **[Meilisearch](https://github.com/meilisearch/meilisearch)** [![GitHub stars](https://img.shields.io/github/stars/meilisearch/meilisearch?style=social&color=white)](https://github.com/meilisearch/meilisearch/stargazers)  
+- **[Meilisearch](https://github.com/meilisearch/meilisearch)** [![GitHub_Stars](https://img.shields.io/github/stars/meilisearch/meilisearch?style=social&color=white)](https://github.com/meilisearch/meilisearch/stargazers)  
   Lightning-fast, open-source search engine written in Rust utilizing LMDB and custom prefix/typo-tolerant indexes as a self-hosted drop-in alternative to Algolia.
 
-- **[Milvus](https://github.com/milvus-io/milvus)** [![GitHub stars](https://img.shields.io/github/stars/milvus-io/milvus?style=social&color=white)](https://github.com/milvus-io/milvus/stargazers)  
+- **[Milvus](https://github.com/milvus-io/milvus)** [![GitHub_Stars](https://img.shields.io/github/stars/milvus-io/milvus?style=social&color=white)](https://github.com/milvus-io/milvus/stargazers)  
   Cloud-native open-source vector database supporting multiple tunable index types (`HNSW`, `IVF_FLAT`, `IVF_PQ`, `DiskANN`, `SCANN`) for billion-scale similarity indexing.
 
-- **[Qdrant](https://github.com/qdrant/qdrant)** [![GitHub stars](https://img.shields.io/github/stars/qdrant/qdrant?style=social&color=white)](https://github.com/qdrant/qdrant/stargazers)  
+- **[Qdrant](https://github.com/qdrant/qdrant)** [![GitHub_Stars](https://img.shields.io/github/stars/qdrant/qdrant?style=social&color=white)](https://github.com/qdrant/qdrant/stargazers)  
   Open-source vector similarity search engine written in Rust featuring custom payload-aware HNSW graph indexes, quantization, and zero-downtime index optimization.
 
-- **[Typesense](https://github.com/typesense/typesense)** [![GitHub stars](https://img.shields.io/github/stars/typesense/typesense?style=social&color=white)](https://github.com/typesense/typesense/stargazers)  
+- **[Typesense](https://github.com/typesense/typesense)** [![GitHub_Stars](https://img.shields.io/github/stars/typesense/typesense?style=social&color=white)](https://github.com/typesense/typesense/stargazers)  
   Fast, typo-tolerant open-source search engine written in C++ engineered for sub-50ms instant search indexing with low memory overhead and simple configuration.
 
-- **[pgvector](https://github.com/pgvector/pgvector)** [![GitHub stars](https://img.shields.io/github/stars/pgvector/pgvector?style=social&color=white)](https://github.com/pgvector/pgvector/stargazers)  
+- **[pgvector](https://github.com/pgvector/pgvector)** [![GitHub_Stars](https://img.shields.io/github/stars/pgvector/pgvector?style=social&color=white)](https://github.com/pgvector/pgvector/stargazers)  
   Open-source vector similarity search extension for PostgreSQL providing specialized HNSW and IVFFlat approximate nearest-neighbor indexes alongside standard relational B-Tree indexes.
 
-- **[Weaviate](https://github.com/weaviate/weaviate)** [![GitHub stars](https://img.shields.io/github/stars/weaviate/weaviate?style=social&color=white)](https://github.com/weaviate/weaviate/stargazers)  
+- **[Weaviate](https://github.com/weaviate/weaviate)** [![GitHub_Stars](https://img.shields.io/github/stars/weaviate/weaviate?style=social&color=white)](https://github.com/weaviate/weaviate/stargazers)  
   Open-source, AI-native vector database combining HNSW vector indexes with inverted BM25 indexes for hybrid search and dynamic index quantization.
 
-- **[Tantivy](https://github.com/quickwit-oss/tantivy)** [![GitHub stars](https://img.shields.io/github/stars/quickwit-oss/tantivy?style=social&color=white)](https://github.com/quickwit-oss/tantivy/stargazers)  
+- **[Tantivy](https://github.com/quickwit-oss/tantivy)** [![GitHub_Stars](https://img.shields.io/github/stars/quickwit-oss/tantivy?style=social&color=white)](https://github.com/quickwit-oss/tantivy/stargazers)  
   Full-text search engine library written in Rust inspired by Apache Lucene, powering high-speed inverted index construction and compressed postings lists.
 
-- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
+- **[OpenSearch](https://github.com/opensearch-project/OpenSearch)** [![GitHub_Stars](https://img.shields.io/github/stars/opensearch-project/OpenSearch?style=social&color=white)](https://github.com/opensearch-project/OpenSearch/stargazers)  
   Community-driven, Apache 2.0-licensed open-source search and analytics suite forked from Elasticsearch offering distributed inverted indexes, k-NN vector indexing, and Index State Management.
 
-- **[gh-ost (GitHub's Online Schema Transmogrifier)](https://github.com/github/gh-ost)** [![GitHub stars](https://img.shields.io/github/stars/github/gh-ost?style=social&color=white)](https://github.com/github/gh-ost/stargazers)  
+- **[gh-ost (GitHub's Online Schema Transmogrifier)](https://github.com/github/gh-ost)** [![GitHub_Stars](https://img.shields.io/github/stars/github/gh-ost?style=social&color=white)](https://github.com/github/gh-ost/stargazers)  
   Triggerless online schema and index migration solution for MySQL enabling DBAs to add, drop, or rebuild large indexes safely with pausable, throttled replication-stream execution.
 
-- **[Manticore Search](https://github.com/manticoresoftware/manticoresearch)** [![GitHub stars](https://img.shields.io/github/stars/manticoresoftware/manticoresearch?style=social&color=white)](https://github.com/manticoresoftware/manticoresearch/stargazers)  
+- **[Manticore Search](https://github.com/manticoresoftware/manticoresearch)** [![GitHub_Stars](https://img.shields.io/github/stars/manticoresoftware/manticoresearch?style=social&color=white)](https://github.com/manticoresoftware/manticoresearch/stargazers)  
   High-performance open-source C++ search and columnar database featuring real-time inverted indexes, secondary indexes, and SQL wire-protocol compatibility.
 
-- **[Quickwit](https://github.com/quickwit-oss/quickwit)** [![GitHub stars](https://img.shields.io/github/stars/quickwit-oss/quickwit?style=social&color=white)](https://github.com/quickwit-oss/quickwit/stargazers)  
+- **[Quickwit](https://github.com/quickwit-oss/quickwit)** [![GitHub_Stars](https://img.shields.io/github/stars/quickwit-oss/quickwit?style=social&color=white)](https://github.com/quickwit-oss/quickwit/stargazers)  
   Cloud-native, distributed search engine built on Tantivy designed for sub-second full-text and log indexing directly on object storage (S3/GCS).
 
-- **[ParadeDB (`pg_search` & `pg_analytics`)](https://github.com/paradedb/paradedb)** [![GitHub stars](https://img.shields.io/github/stars/paradedb/paradedb?style=social&color=white)](https://github.com/paradedb/paradedb/stargazers)  
+- **[ParadeDB (`pg_search` & `pg_analytics`)](https://github.com/paradedb/paradedb)** [![GitHub_Stars](https://img.shields.io/github/stars/paradedb/paradedb?style=social&color=white)](https://github.com/paradedb/paradedb/stargazers)  
   Open-source PostgreSQL extension built on Rust and Tantivy adding BM25 full-text search indexes and columnar analytical indexing directly inside Postgres.
 
-- **[pgHero](https://github.com/ankane/pghero)** [![GitHub stars](https://img.shields.io/github/stars/ankane/pghero?style=social&color=white)](https://github.com/ankane/pghero/stargazers)  
+- **[pgHero](https://github.com/ankane/pghero)** [![GitHub_Stars](https://img.shields.io/github/stars/ankane/pghero?style=social&color=white)](https://github.com/ankane/pghero/stargazers)  
   Lightweight, open-source PostgreSQL performance and index health dashboard surfacing missing indexes, unused indexes, duplicate indexes, and index bloat percentages.
 
-- **[Apache Lucene](https://github.com/apache/lucene)** [![GitHub stars](https://img.shields.io/github/stars/apache/lucene?style=social&color=white)](https://github.com/apache/lucene/stargazers)  
+- **[Apache Lucene](https://github.com/apache/lucene)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/lucene?style=social&color=white)](https://github.com/apache/lucene/stargazers)  
   Foundational open-source high-performance text search engine library providing inverted indexes, BKD spatial trees, and HNSW vector indexes for Elasticsearch, OpenSearch, and Solr.
 
-- **[PEV2 (Postgres Explain Visualizer 2)](https://github.com/dalibo/pev2)** [![GitHub stars](https://img.shields.io/github/stars/dalibo/pev2?style=social&color=white)](https://github.com/dalibo/pev2/stargazers)  
+- **[PEV2 (Postgres Explain Visualizer 2)](https://github.com/dalibo/pev2)** [![GitHub_Stars](https://img.shields.io/github/stars/dalibo/pev2?style=social&color=white)](https://github.com/dalibo/pev2/stargazers)  
   Open-source visual `EXPLAIN` plan analyzer that highlights expensive sequential scans, bitmap heap scans, and index-only scan opportunities.
 
-- **[pg_partman](https://github.com/pgpartman/pg_partman)** [![GitHub stars](https://img.shields.io/github/stars/pgpartman/pg_partman?style=social&color=white)](https://github.com/pgpartman/pg_partman/stargazers)  
+- **[pg_partman](https://github.com/pgpartman/pg_partman)** [![GitHub_Stars](https://img.shields.io/github/stars/pgpartman/pg_partman?style=social&color=white)](https://github.com/pgpartman/pg_partman/stargazers)  
   Partition management extension for PostgreSQL that keeps B-Tree and BRIN indexes small, fast, and cache-friendly by automating time- and serial-based table partitioning.
 
-- **[pg_repack](https://github.com/reorg/pg_repack)** [![GitHub stars](https://img.shields.io/github/stars/reorg/pg_repack?style=social&color=white)](https://github.com/reorg/pg_repack/stargazers)  
+- **[pg_repack](https://github.com/reorg/pg_repack)** [![GitHub_Stars](https://img.shields.io/github/stars/reorg/pg_repack?style=social&color=white)](https://github.com/reorg/pg_repack/stargazers)  
   High-speed open-source PostgreSQL utility for rebuilding bloated tables and indexes online without holding heavy `ACCESS EXCLUSIVE` locks that block production reads and writes.
 
-- **[Dexter (PostgreSQL Index Advisor)](https://github.com/ankane/dexter)** [![GitHub stars](https://img.shields.io/github/stars/ankane/dexter?style=social&color=white)](https://github.com/ankane/dexter/stargazers)  
+- **[Dexter (PostgreSQL Index Advisor)](https://github.com/ankane/dexter)** [![GitHub_Stars](https://img.shields.io/github/stars/ankane/dexter?style=social&color=white)](https://github.com/ankane/dexter/stargazers)  
   Automatic open-source indexer for PostgreSQL that ingests slow query logs or `pg_stat_statements` and tests candidate indexes using `HypoPG` to recommend high-impact additions.
 
-- **[HypoPG](https://github.com/HypoPG/hypopg)** [![GitHub stars](https://img.shields.io/github/stars/HypoPG/hypopg?style=social&color=white)](https://github.com/HypoPG/hypopg/stargazers)  
+- **[HypoPG](https://github.com/HypoPG/hypopg)** [![GitHub_Stars](https://img.shields.io/github/stars/HypoPG/hypopg?style=social&color=white)](https://github.com/HypoPG/hypopg/stargazers)  
   Essential PostgreSQL extension adding support for hypothetical (virtual) indexes so DBAs and automated advisors can verify whether an index improves an `EXPLAIN` plan without incurring disk or write overhead.
 
-- **[Percona Toolkit (`pt-duplicate-key-checker`, `pt-index-usage`, `pt-online-schema-change`)](https://github.com/percona/percona-toolkit)** [![GitHub stars](https://img.shields.io/github/stars/percona/percona-toolkit?style=social&color=white)](https://github.com/percona/percona-toolkit/stargazers)  
+- **[Percona Toolkit (`pt-duplicate-key-checker`, `pt-index-usage`, `pt-online-schema-change`)](https://github.com/percona/percona-toolkit)** [![GitHub_Stars](https://img.shields.io/github/stars/percona/percona-toolkit?style=social&color=white)](https://github.com/percona/percona-toolkit/stargazers)  
   Battle-tested open-source command-line utilities for MySQL and MariaDB that inspect schemas, find redundant/unused indexes, and perform non-blocking online index migrations.
 
-- **[mongosh](https://github.com/mongodb-js/mongosh)** [![GitHub stars](https://img.shields.io/github/stars/mongodb-js/mongosh?style=social&color=white)](https://github.com/mongodb-js/mongosh/stargazers)  
+- **[mongosh](https://github.com/mongodb-js/mongosh)** [![GitHub_Stars](https://img.shields.io/github/stars/mongodb-js/mongosh?style=social&color=white)](https://github.com/mongodb-js/mongosh/stargazers)  
   Official open-source MongoDB Shell for inspecting index hit counters (`$indexStats`), ESR key patterns, and `IXSCAN` vs. `COLLSCAN` execution plans.
 
-- **[pg_qualstats](https://github.com/powa-team/pg_qualstats)** [![GitHub stars](https://img.shields.io/github/stars/powa-team/pg_qualstats?style=social&color=white)](https://github.com/powa-team/pg_qualstats/stargazers)  
+- **[pg_qualstats](https://github.com/powa-team/pg_qualstats)** [![GitHub_Stars](https://img.shields.io/github/stars/powa-team/pg_qualstats?style=social&color=white)](https://github.com/powa-team/pg_qualstats/stargazers)  
   PostgreSQL extension recording detailed statistics on predicates (`WHERE` and `JOIN` clauses) executed across queries to identify missing single-column and multi-column indexes.
 
-- **[pgindexhealth](https://github.com/mfvanek/pg-index-health)** [![GitHub stars](https://img.shields.io/github/stars/mfvanek/pg-index-health?style=social&color=white)](https://github.com/mfvanek/pg-index-health/stargazers)  
+- **[pgindexhealth](https://github.com/mfvanek/pg-index-health)** [![GitHub_Stars](https://img.shields.io/github/stars/mfvanek/pg-index-health?style=social&color=white)](https://github.com/mfvanek/pg-index-health/stargazers)  
   Open-source Java library and diagnostic tool for analyzing PostgreSQL index health—detecting invalid, duplicated, intersected, bloated, or missing foreign-key indexes in CI/CD and production.
 
-- **[PoWA (PostgreSQL Workload Analyzer)](https://github.com/powa-team/powa-web)** [![GitHub stars](https://img.shields.io/github/stars/powa-team/powa-web?style=social&color=white)](https://github.com/powa-team/powa-web/stargazers)  
+- **[PoWA (PostgreSQL Workload Analyzer)](https://github.com/powa-team/powa-web)** [![GitHub_Stars](https://img.shields.io/github/stars/powa-team/powa-web?style=social&color=white)](https://github.com/powa-team/powa-web/stargazers)  
   Open-source workload profiler and index advisor for PostgreSQL combining `pg_stat_statements` and `pg_qualstats` to suggest optimal indexes via a web dashboard.
 
 ---
